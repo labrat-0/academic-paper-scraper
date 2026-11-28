@@ -1,4 +1,12 @@
-<img src="https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/wCP1WauwRX2Gr3Gir-actor-sPY7QGq3ClozbqCVe-P71nEelMlf-academic-paper-scraper.png" alt="Academic Paper Scraper logo" width="120">
+<div align="center">
+
+<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/academic-paper-scraper/main/.github/ratlabs-banner.svg" alt="RatLabs · Academic Paper Scraper" width="100%"></a>
+
+![python](https://img.shields.io/badge/python-api-39d353?style=for-the-badge&labelColor=000000&color=0b130c&logo=python&logoColor=39d353)
+[![apify](https://img.shields.io/badge/apify-live_actor-39d353?style=for-the-badge&labelColor=000000&color=0b130c)](https://apify.com/labrat011/academic-paper-scraper)
+[![ratlabs](https://img.shields.io/badge/ratlabs-lab-39d353?style=for-the-badge&labelColor=000000&color=0b130c)](https://ratlabs.tech)
+
+</div>
 
 # Academic Paper Scraper
 
@@ -332,3 +340,13 @@ Yes. Call the actor via the Apify REST API, poll for results, and download in JS
 ## Feedback
 
 Found a bug or have a feature request? Open an issue on the Issues tab in Apify Console.
+
+---
+
+<div align="center">
+
+<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/academic-paper-scraper/main/.github/ratlabs-footer.svg" alt="Examine methodically and truly everything that comes before you. Marcus Aurelius" width="100%"></a>
+
+<sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
+
+</div>
