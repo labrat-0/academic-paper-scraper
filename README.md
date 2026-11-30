@@ -345,7 +345,7 @@ Found a bug or have a feature request? Open an issue on the Issues tab in Apify 
 
 <div align="center">
 
-<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/academic-paper-scraper/main/.github/ratlabs-footer.svg?v=202611290858" alt="Examine methodically and truly everything that comes before you. Marcus Aurelius" width="100%"></a>
+<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/academic-paper-scraper/main/.github/ratlabs-footer.svg?v=202611291812" alt="Examine methodically and truly everything that comes before you. Marcus Aurelius" width="100%"></a>
 
 <sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
 
