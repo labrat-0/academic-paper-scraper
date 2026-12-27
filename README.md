@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/academic-paper-scraper/main/.github/ratlabs-banner.svg?v=202611290858" alt="RatLabs · Academic Paper Scraper" width="100%"></a>
+<a href="https://ratlabs.tech"><img src="https://cdn.jsdelivr.net/gh/labrat-0/academic-paper-scraper@246e75e4dd24e65896a2e3b9964409aaed2ec77e/.github/hero.svg" alt="Academic Paper Scraper: search 226M+ papers as clean JSON, beside a carved head of an apostle" width="100%"></a>
 
 ![python](https://img.shields.io/badge/python-api-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b&logo=python&logoColor=7aa2f7)
 [![apify](https://img.shields.io/badge/apify-live_actor-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)](https://apify.com/labrat011/academic-paper-scraper)
