@@ -2,9 +2,9 @@
 
 <a href="https://ratlabs.tech"><img src="https://cdn.jsdelivr.net/gh/labrat-0/academic-paper-scraper@246e75e4dd24e65896a2e3b9964409aaed2ec77e/.github/hero.svg" alt="Academic Paper Scraper: search 226M+ papers as clean JSON, beside a carved head of an apostle" width="100%"></a>
 
-![python](https://img.shields.io/badge/python-api-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b&logo=python&logoColor=7aa2f7)
-[![apify](https://img.shields.io/badge/apify-live_actor-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)](https://apify.com/labrat011/academic-paper-scraper)
-[![ratlabs](https://img.shields.io/badge/ratlabs-lab-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)](https://ratlabs.tech)
+![python](https://cdn.jsdelivr.net/gh/labrat-0/academic-paper-scraper@d9a5cc8ef8a3d19a43f3e969ee11844d320f5d36/.github/badges/python.svg)
+[![apify](https://cdn.jsdelivr.net/gh/labrat-0/academic-paper-scraper@d9a5cc8ef8a3d19a43f3e969ee11844d320f5d36/.github/badges/apify.svg)](https://apify.com/labrat011/academic-paper-scraper)
+[![ratlabs](https://cdn.jsdelivr.net/gh/labrat-0/academic-paper-scraper@d9a5cc8ef8a3d19a43f3e969ee11844d320f5d36/.github/badges/ratlabs.svg)](https://ratlabs.tech)
 
 </div>
 
